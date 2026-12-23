@@ -9,12 +9,14 @@
   <img src="https://img.shields.io/badge/platform-Switch %7C Emulator-0E7C7B" alt="Platform">
   <img src="https://img.shields.io/badge/mod-gratis-0E0E10" alt="Mod gratis">
   <a href="https://trakteer.id/patchpoint"><img src="https://img.shields.io/badge/Trakteer-Traktir%20Cendol-red" alt="Traktir Cendol"></a>
+  <a href="https://www.facebook.com/share/1CXNeR8CGp/"><img src="https://img.shields.io/badge/Facebook-Fanpage-1877F2?logo=facebook&logoColor=white" alt="Fanpage Facebook"></a>
 </p>
 
 <p align="center">
   <a href="https://patchpoint.pages.dev/mods/layton">Website</a> ·
   <a href="https://github.com/patchpointmods/layton-steam-indo/releases">Download</a> ·
-  <a href="https://trakteer.id/patchpoint">Trakteer</a>
+  <a href="https://trakteer.id/patchpoint">Trakteer</a> ·
+  <a href="https://www.facebook.com/share/1CXNeR8CGp/">Fanpage</a>
 </p>
 
 Screenshot:
